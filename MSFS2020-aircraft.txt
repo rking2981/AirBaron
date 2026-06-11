@@ -1,0 +1,31 @@
+Model Name,ICAO,MTOW (lbs),Cruise Speed (KTAS),Payload Stations,Max Passengers,Range (NM),Fuel Economy Bucket,Takeoff Distance Bucket,Category
+Airbus A320neo,A20N,174165,455,"Forward Cargo, Aft Cargo, Row 1-6, Row 7-14, Row 15-22, Row 23-30",180,3500,Medium Jet,Medium Runway (6000-8000 ft),M2J
+Boeing 747-8 Intercontinental,B748,987000,493,"Forward Belly, Aft Belly, Main Deck Zone A-E, Upper Deck Business",410,8000,Super Heavy Jet,Major Runway (>8000 ft),H4J
+Boeing 787-10 Dreamliner,B78X,560000,488,"Forward Cargo, Aft Cargo, Bulk, Business Cabin, Econ Cabin Front, Econ Cabin Aft",330,6430,Heavy Jet,Major Runway (>8000 ft),H2J
+Beechcraft King Air 350i,B350,15000,312,"Nose Baggage, Wing Lockers, Rear Baggage, Club Forward, Club Aft",9,1800,Light Turboprop,Short Runway (<4000 ft),L2T
+Cessna 208B Grand Caravan EX,C208,8807,195,"Cargo Pod Zone A-D, Aft Cabin Cargo, Row 1-2 Pax, Row 3-4 Pax, Row 5 Pax",11,964,Light Turboprop,Short Runway (<4000 ft),L1T
+Cessna Citation CJ4,C25A,17110,451,"Nose Baggage, Aft Baggage, Seat 1-2, Seat 3-4, Seat 5-6, Lavatory Seat",7,2165,Light Jet,Regional Runway (4000-6000 ft),L2J
+Cessna Citation Longitude,C700,39500,483,"Aft Baggage Bay, Forward Club Seats, Aft Club Seats, Divan Station",12,3500,Medium Jet,Medium Runway (6000-8000 ft),M2J
+Aviat Pitts Special S2S,PTS2,1150,152,Pilot Seat,0,300,Piston Low,Short Runway (<4000 ft),L1P
+Beechcraft Bonanza G36,BE36,3650,176,"Front Seats, Middle Club Seats, Rear Seats, Aft Baggage",5,920,Piston High,Short Runway (<4000 ft),L1P
+Beechcraft Baron G58,BE58,5500,202,"Nose Baggage, Front Seats, Middle Club, Rear Seats, Aft Baggage",5,1480,Piston High,Short Runway (<4000 ft),L2P
+Cessna 152,C152,1670,107,"Pilot/Passenger, Baggage Area A, Baggage Area B",1,415,Piston Low,Short Runway (<4000 ft),L1P
+Cessna 152 Aerobat,C152,1670,107,"Pilot/Passenger, Baggage Area A",1,320,Piston Low,Short Runway (<4000 ft),L1P
+Cessna 172 Skyhawk (G1000),C172,2550,124,"Front Seats, Rear Seats, Baggage Area 1, Baggage Area 2",3,640,Piston Low,Short Runway (<4000 ft),L1P
+Cessna 172 Skyhawk (Classic),C172,2550,122,"Front Seats, Rear Seats, Baggage Area 1, Baggage Area 2",3,640,Piston Low,Short Runway (<4000 ft),L1P
+Cirrus SR22,SR22,3600,183,"Front Seats, Rear Seats, Baggage Compartment",3,1049,Piston High,Short Runway (<4000 ft),L1P
+CubCrafters XCub,CCX,2300,126,"Pilot, Passenger, Cargo Area",1,700,Piston Low,STOL Runway (<4000 ft),L1P
+Diamond DA40 NG,DA40,2888,136,"Front Seats, Rear Seats, Baggage Extension",3,940,Piston Low,Short Runway (<4000 ft),L1P
+Diamond DA40-TDI,DA40,2535,130,"Front Seats, Rear Seats, Baggage Bay",3,940,Piston Low,Short Runway (<4000 ft),L1P
+Diamond DA62,DA62,5071,171,"Nose Left Baggage, Nose Right Baggage, Front Seats, Middle Rows, Aft Folding Seats",6,1283,Piston High,Short Runway (<4000 ft),L2P
+Diamond DV20,DV20,1764,125,"Pilot/Passenger, Baggage Compartment",1,560,Piston Low,Short Runway (<4000 ft),L1P
+EXTRA 330LT,E330,2100,150,"Front Seat, Rear Seat",1,600,Piston Low,Short Runway (<4000 ft),L1P
+Flight Design CTSL,FDCT,1320,120,"Left Seat, Right Seat, Luggage Left, Luggage Right",1,650,Piston Low,Short Runway (<4000 ft),L1P
+ICON A5,ICON,1510,85,"Pilot/Passenger, Cargo Baggage Area",1,427,Piston Low,Water / Short Runway,L1P
+JMB Aircraft VL-3,VL3,1323,130,"Pilot, Passenger, Baggage Locker",1,690,Piston Low,Short Runway (<4000 ft),L1P
+Pipistrel Virus SW 121,PIVI,1323,122,"Left Seat, Right Seat, Baggage Compartment",1,640,Piston Low,Short Runway (<4000 ft),L1P
+Robin DR400/140 Cadet,DR40,2205,115,"Front Seats, Rear Seats, Baggage Area",3,500,Piston Low,Short Runway (<4000 ft),L1P
+Robin CAP 10,CP10,1829,135,"Left Seat, Right Seat",1,650,Piston Low,Short Runway (<4000 ft),L1P
+Textron Aviation Cessna 172 Skyhawk,C172,2550,124,"Front Seats, Rear Seats, Baggage Bay 1",3,640,Piston Low,Short Runway (<4000 ft),L1P
+Zlin Aviation Savage Cub,ZVCU,1235,91,"Front Seat, Rear Seat, Rear Baggage Bag",1,377,Piston Low,STOL Runway (<4000 ft),L1P
+Zlin Shock Ultra,ZSU,1320,75,"Pilot, Passenger",1,350,Piston Low,Extreme STOL (<2000 ft),L1P
