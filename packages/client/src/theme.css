@@ -1,0 +1,142 @@
+/* Light theme (default) */
+:root,
+[data-theme="light"] {
+  --bg-app:        #f4f5f7;
+  --bg-panel:      #ffffff;
+  --bg-panel-alt:  #f0f2f5;
+  --bg-row-hover:  #eaf0fb;
+  --bg-row-select: #cce0ff;
+  --border:        #d0d7de;
+  --border-light:  #e8ebef;
+
+  --text-primary:   #1f2328;
+  --text-secondary: #57606a;
+  --text-muted:     #57606a;
+
+  --accent-blue:   #0969da;
+  --accent-green:  #1a7f37;
+  --accent-yellow: #9a6700;
+  --accent-red:    #cf222e;
+
+  --nav-bg:        #24292f;
+  --nav-border:    #1b1f24;
+  --nav-item-bg:   #32383f;
+  --nav-item-hover:#424950;
+  --nav-item-active:#0969da;
+  --nav-text:      #f0f6fc;
+
+  --statusbar-bg:     #24292f;
+  --statusbar-border: #1b1f24;
+
+  --btn-primary-bg:    #1a7f37;
+  --btn-primary-hover: #2da44e;
+  --btn-secondary-bg:  #f6f8fa;
+  --btn-secondary-hover: #e8ebef;
+  --btn-blue-bg:    #0969da;
+  --btn-blue-hover: #0860ca;
+
+  --input-bg:     #ffffff;
+  --input-border: #d0d7de;
+  --input-focus:  #0969da;
+
+  --scrollbar-track: #f6f8fa;
+  --scrollbar-thumb: #d0d7de;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --bg-app:        #0d1117;
+  --bg-panel:      #161b22;
+  --bg-panel-alt:  #1c2128;
+  --bg-row-hover:  #1f2937;
+  --bg-row-select: #1d3557;
+  --border:        #30363d;
+  --border-light:  #21262d;
+
+  --text-primary:   #e6edf3;
+  --text-secondary: #8b949e;
+  --text-muted:     #484f58;
+
+  --accent-blue:   #388bfd;
+  --accent-green:  #3fb950;
+  --accent-yellow: #d29922;
+  --accent-red:    #f85149;
+
+  --nav-bg:        #161b22;
+  --nav-border:    #30363d;
+  --nav-item-bg:   #1f2937;
+  --nav-item-hover:#2d3748;
+  --nav-item-active:#1d3557;
+  --nav-text:      #e6edf3;
+
+  --statusbar-bg:  #161b22;
+  --statusbar-border: #30363d;
+
+  --btn-primary-bg:    #238636;
+  --btn-primary-hover: #2ea043;
+  --btn-secondary-bg:  #21262d;
+  --btn-secondary-hover: #30363d;
+  --btn-blue-bg:    #1f6feb;
+  --btn-blue-hover: #388bfd;
+
+  --input-bg:     #0d1117;
+  --input-border: #30363d;
+  --input-focus:  #388bfd;
+
+  --scrollbar-track: #161b22;
+  --scrollbar-thumb: #30363d;
+}
+
+/* Baron theme (burgundy & gold) */
+[data-theme="baron"] {
+  --bg-app:        #1a0a0a;
+  --bg-panel:      #2a1010;
+  --bg-panel-alt:  #331515;
+  --bg-row-hover:  #3d1a1a;
+  --bg-row-select: #4a1f1f;
+  --border:        #5a2d2d;
+  --border-light:  #3d1a1a;
+
+  --text-primary:   #f0d080;
+  --text-secondary: #c4a44a;
+  --text-muted:     #7a5a2a;
+
+  --accent-blue:   #c9a227;
+  --accent-green:  #8ab04a;
+  --accent-yellow: #e8c44a;
+  --accent-red:    #d94040;
+
+  --nav-bg:        #1a0a0a;
+  --nav-border:    #5a2d2d;
+  --nav-item-bg:   #2a1010;
+  --nav-item-hover:#3d1a1a;
+  --nav-item-active:#5a2d00;
+  --nav-text:      #f0d080;
+
+  --statusbar-bg:     #1a0a0a;
+  --statusbar-border: #5a2d2d;
+
+  --btn-primary-bg:    #8b6914;
+  --btn-primary-hover: #a07c1a;
+  --btn-secondary-bg:  #331515;
+  --btn-secondary-hover: #3d1a1a;
+  --btn-blue-bg:    #c9a227;
+  --btn-blue-hover: #e8c44a;
+
+  --input-bg:     #1a0a0a;
+  --input-border: #5a2d2d;
+  --input-focus:  #c9a227;
+
+  --scrollbar-track: #2a1010;
+  --scrollbar-thumb: #5a2d2d;
+}
+
+/* Global resets using theme vars */
+body {
+  background: var(--bg-app);
+  color: var(--text-primary);
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--scrollbar-track); }
+::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 3px; }
