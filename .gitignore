@@ -1,17 +1,18 @@
+# Only docs/ is tracked — everything else is private
+packages/
 node_modules/
-dist/
-.env
-.env.*
-!.env.example
-*.js.map
-
-# Reference material — not for public repo
-screenshots/
-new-screenshots/
-Air Baron-Idea.md
-MSFS2020-aircraft.txt
-msfs24-aircraft.txt
+*.json
+*.yaml
+*.yml
+*.ts
+*.tsx
+*.js
+*.css
+*.txt
+*.md
 *.png
 *.jpg
+*.csv
+screenshots/
+new-screenshots/
 !docs/**
-!packages/client/public/**

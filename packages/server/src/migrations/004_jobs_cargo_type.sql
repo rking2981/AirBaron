@@ -1,1 +1,0 @@
-ALTER TABLE jobs ADD COLUMN IF NOT EXISTS cargo_type TEXT;
