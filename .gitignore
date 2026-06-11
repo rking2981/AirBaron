@@ -4,3 +4,14 @@ dist/
 .env.*
 !.env.example
 *.js.map
+
+# Reference material — not for public repo
+screenshots/
+new-screenshots/
+Air Baron-Idea.md
+MSFS2020-aircraft.txt
+msfs24-aircraft.txt
+*.png
+*.jpg
+!docs/**
+!packages/client/public/**
